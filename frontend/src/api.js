@@ -15,6 +15,8 @@ function csrfToken() {
 async function call(method, path, body) {
   let response
   try {
+    // Logging out removes the token. Any GET brings a new one, so the next login works at once.
+    if (method !== 'GET' && !csrfToken()) await fetch('/api/me')
     response = await fetch('/api' + path, {
       method,
       headers: { 'Content-Type': 'application/json', 'X-XSRF-TOKEN': csrfToken() },
