@@ -37,7 +37,7 @@ class SecurityConfig {
     /** BCrypt is a slow one-way hash with a random salt. The real password is never stored. */
     @Bean
     PasswordEncoder passwords() {
-        return new BCryptPasswordEncoder(12);
+        return new BCryptPasswordEncoder();
     }
 
     @Bean

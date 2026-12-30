@@ -31,6 +31,10 @@ This password is only for the demo. Set the `ADMIN_PASSWORD` environment variabl
 
 For development, run `npm run dev` in `frontend` while the backend is running, and open http://localhost:5173.
 
+## Put it online
+
+The `Dockerfile` builds the frontend and backend into one image, so any Docker host can run it (for example Render). Set `ADMIN_PASSWORD` there. On a free Render server the disk is temporary, so added users and roles are lost when the server sleeps or restarts, and the default Admin is created again.
+
 ## How each requirement is met
 
 | Requirement | How it works | Where |
