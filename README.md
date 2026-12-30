@@ -6,6 +6,8 @@ A small web app with user management, role management and role-based access.
 - **Backend:** Java 21, Spring Boot 4, Spring Security
 - **Database:** SQLite (one file, created at the first start, nothing to install)
 
+**Live app:** https://role-access-app.onrender.com/ (free server, so the first load can take a minute or more; it uses its own admin password, not the one below)
+
 I built this with Claude Code as a 24-hour technical assignment.
 
 ## Run it
@@ -76,4 +78,4 @@ cd backend
 ## Limits
 
 - The database triggers stop SQL deletes. Someone who can open the server's files could still remove the trigger or the whole file.
-- Not included yet: changing your own password, a limit on wrong login attempts, and HTTPS. A real launch would need these.
+- Not included yet: changing your own password, a limit on wrong login attempts, and HTTPS when you run it yourself (the live app has HTTPS from Render). A real launch would need these.
